@@ -10,7 +10,7 @@ interface Props {
 const { title, description, image = '/og-default.png', type = 'website', noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const socialImage = new URL(image, Astro.site).href;
-const nav = [['Photography', '/'], ['Stories', '/stories/'], ['Albums', '/albums/'], ['About', '/about/']];
+const nav = [['Photography', '/'], ['Stories', '/stories/'], ['Albums', '/albums/'], ['Travels ↗', 'https://ehsanbz.github.io/journeys/'], ['About', '/about/']];
 const path = Astro.url.pathname;
 ---
 <!doctype html>
@@ -33,6 +33,12 @@ const path = Astro.url.pathname;
     <meta property="og:image" content={socialImage} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={socialImage} />
+    <style>
+      .header-inner, .site-header nav ul { flex-wrap: wrap; }
+      @media (max-width: 840px) {
+        .site-header nav ul { gap: 0 16px; }
+      }
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to photographs</a>
