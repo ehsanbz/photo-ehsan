@@ -10,7 +10,7 @@ interface Props {
 const { title, description, image = '/og-default.png', type = 'website', noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const socialImage = new URL(image, Astro.site).href;
-const nav = [['Photography', '/'], ['Stories', '/stories/'], ['Albums', '/albums/'], ['Travels ↗', 'https://ehsanbz.github.io/journeys/'], ['About', '/about/']];
+const nav = [['Photography', '/'], ['Stories', '/stories/'], ['Albums', '/albums/'], ['Travels ↗', 'https://travels.ehsan.bz/'], ['About', '/about/']];
 const path = Astro.url.pathname;
 ---
 <!doctype html>
